@@ -1,0 +1,8 @@
+{
+    "model": "TensorRT INT8",
+    "precision": 0.9475885642989462,
+    "recall": 0.893637257912926,
+    "mAP50": 0.9544186069389222,
+    "mAP50_95": 0.6670331597441563,
+    "evaluation_time_seconds": 2.2
+}

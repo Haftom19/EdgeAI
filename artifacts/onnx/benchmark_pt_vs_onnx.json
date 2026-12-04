@@ -1,0 +1,31 @@
+{
+  "settings": {
+    "image": "/content/drive/MyDrive/MOT20_project/Data/mot20_yolo/images/val/MOT20-01_000344.jpg",
+    "imgsz": 1280,
+    "batch": 1,
+    "conf": 0.25,
+    "iou": 0.5,
+    "max_det": 300,
+    "warmup": 10,
+    "repeats": 100,
+    "gpu": "Tesla T4"
+  },
+  "pytorch": {
+    "model": "/content/drive/MyDrive/EdgeAI/models/best.pt",
+    "preprocess_ms": 4.9428462500122805,
+    "inference_ms": 16.251426070007255,
+    "postprocess_ms": 1.5300040500051182,
+    "predict_call_mean_ms": 39.03438032000395,
+    "predict_call_median_ms": 38.31489500009866,
+    "predict_call_p95_ms": 44.82897100001537
+  },
+  "onnx": {
+    "model": "/content/drive/MyDrive/EdgeAI/artifacts/onnx/best.onnx",
+    "preprocess_ms": 6.5960457399955885,
+    "inference_ms": 29.853584540007887,
+    "postprocess_ms": 1.8863744099985524,
+    "predict_call_mean_ms": 55.953133699988484,
+    "predict_call_median_ms": 54.38379500014889,
+    "predict_call_p95_ms": 63.83859199991093
+  }
+}

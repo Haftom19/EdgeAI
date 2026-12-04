@@ -1,0 +1,309 @@
+{
+  "created_utc": "2026-11-29T18:48:10Z",
+  "environment": {
+    "python": "3.13.16",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "torch": "2.14.1+cu130",
+    "torch_cuda": "13.0",
+    "ultralytics": "8.4.220",
+    "tensorrt": "11.5.0.63",
+    "onnx": "1.21.0",
+    "onnxruntime": "1.30.0",
+    "ort_providers": [
+      "TensorrtExecutionProvider",
+      "CUDAExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "gpu": "Tesla T4",
+    "gpu_memory_gb": 14.56,
+    "modelopt": "0.48.0"
+  },
+  "configuration": {
+    "imgsz": 1280,
+    "batch": 1,
+    "acc_conf": 0.001,
+    "deploy_conf": 0.25,
+    "iou": 0.5,
+    "max_det": 300,
+    "warmup": 20,
+    "passes": 5,
+    "tolerance_map50_95": 0.01
+  },
+  "dataset": {
+    "yaml": "/content/drive/MyDrive/MOT20_project/Data/mot20_yolo/data.yaml",
+    "val_images": 43,
+    "sequences": [
+      "MOT20-01"
+    ]
+  },
+  "formats": {
+    "pytorch": {
+      "label": "PyTorch FP32",
+      "file": "/content/drive/MyDrive/EdgeAI/models/best.pt",
+      "accuracy": {
+        "precision": 0.9508555827474656,
+        "recall": 0.8842676311030742,
+        "mAP50": 0.9403549046215446,
+        "mAP50_95": 0.6653199160063414,
+        "images": 43,
+        "conf": 0.001,
+        "iou": 0.5,
+        "eval_seconds": 44.7
+      },
+      "deploy_pr": {
+        "conf": 0.25,
+        "precision": 0.931704260651629,
+        "recall": 0.8963230861965039,
+        "detections_per_image": 37.116279069767444,
+        "gt_per_image": 38.58139534883721,
+        "f1": 0.9136712749615975
+      },
+      "performance": {
+        "preprocess": {
+          "mean": 3.1624587255845293,
+          "median": 3.0489179998767213,
+          "p95": 4.023744899996017
+        },
+        "inference": {
+          "mean": 33.8580809907208,
+          "median": 33.972261999679176,
+          "p95": 34.90957600006368
+        },
+        "postprocess": {
+          "mean": 1.7773705581423074,
+          "median": 1.7157990000669088,
+          "p95": 2.3045266002554854
+        },
+        "end_to_end": {
+          "mean": 40.498116627912715,
+          "median": 40.506197000013344,
+          "p95": 41.75161089988251
+        },
+        "model_fps": 29.53504660450371,
+        "end_to_end_fps": 24.69250630066992,
+        "gpu_used_mb": 1407.0,
+        "timed_predictions": 215,
+        "warmup": 20,
+        "gpu": "Tesla T4"
+      },
+      "size_mb": 19.43
+    },
+    "onnx": {
+      "label": "ONNX FP32",
+      "file": "/content/drive/MyDrive/EdgeAI/artifacts/onnx/best.onnx",
+      "accuracy": {
+        "precision": 0.9508555263152279,
+        "recall": 0.8842676311030742,
+        "mAP50": 0.9403549046215446,
+        "mAP50_95": 0.6653199160063414,
+        "images": 43,
+        "conf": 0.001,
+        "iou": 0.5,
+        "eval_seconds": 3.4
+      },
+      "deploy_pr": {
+        "conf": 0.25,
+        "precision": 0.931704260651629,
+        "recall": 0.8963230861965039,
+        "detections_per_image": 37.116279069767444,
+        "gt_per_image": 38.58139534883721,
+        "f1": 0.9136712749615975
+      },
+      "performance": {
+        "preprocess": {
+          "mean": 3.144150562789142,
+          "median": 3.044954999950278,
+          "p95": 4.188018100148836
+        },
+        "inference": {
+          "mean": 35.61912231627799,
+          "median": 35.4501279998658,
+          "p95": 37.19210580006802
+        },
+        "postprocess": {
+          "mean": 1.939823493031263,
+          "median": 1.9085969997831853,
+          "p95": 2.4194664998503863
+        },
+        "end_to_end": {
+          "mean": 42.494297911627314,
+          "median": 42.35481900013838,
+          "p95": 44.64059909992102
+        },
+        "model_fps": 28.074807434067477,
+        "end_to_end_fps": 23.532569053844266,
+        "gpu_used_mb": 2285.0,
+        "timed_predictions": 215,
+        "warmup": 20,
+        "gpu": "Tesla T4"
+      },
+      "size_mb": 36.87
+    },
+    "trt_fp32": {
+      "label": "TensorRT FP32",
+      "file": "/content/drive/MyDrive/EdgeAI/artifacts/tensorrt/best_fp32.engine",
+      "accuracy": {
+        "precision": 0.9508554556770261,
+        "recall": 0.8842676311030742,
+        "mAP50": 0.9403549046215446,
+        "mAP50_95": 0.6653199160063414,
+        "images": 43,
+        "conf": 0.001,
+        "iou": 0.5,
+        "eval_seconds": 3.5
+      },
+      "deploy_pr": {
+        "conf": 0.25,
+        "precision": 0.931704260651629,
+        "recall": 0.8963230861965039,
+        "detections_per_image": 37.116279069767444,
+        "gt_per_image": 38.58139534883721,
+        "f1": 0.9136712749615975
+      },
+      "performance": {
+        "preprocess": {
+          "mean": 2.98115535349711,
+          "median": 2.8827189998992253,
+          "p95": 3.8297439000416484
+        },
+        "inference": {
+          "mean": 29.315237516284256,
+          "median": 29.432687999815244,
+          "p95": 30.596288000242566
+        },
+        "postprocess": {
+          "mean": 1.7096989627642087,
+          "median": 1.6304260002470983,
+          "p95": 2.3464498999601346
+        },
+        "end_to_end": {
+          "mean": 35.5502776046494,
+          "median": 35.51344800007428,
+          "p95": 37.108892900232604
+        },
+        "model_fps": 34.11195285197714,
+        "end_to_end_fps": 28.129175561464987,
+        "gpu_used_mb": 1777.0,
+        "timed_predictions": 215,
+        "warmup": 20,
+        "gpu": "Tesla T4"
+      },
+      "size_mb": 378.7
+    },
+    "trt_fp16": {
+      "label": "TensorRT FP16",
+      "file": "/content/drive/MyDrive/EdgeAI/artifacts/tensorrt/best_fp16.engine",
+      "accuracy": {
+        "precision": 0.9496004612283682,
+        "recall": 0.8858549491460883,
+        "mAP50": 0.9406062241105435,
+        "mAP50_95": 0.6646886975556068,
+        "images": 43,
+        "conf": 0.001,
+        "iou": 0.5,
+        "eval_seconds": 2.5
+      },
+      "deploy_pr": {
+        "conf": 0.25,
+        "precision": 0.9322459222082811,
+        "recall": 0.8957203134418324,
+        "detections_per_image": 37.06976744186046,
+        "gt_per_image": 38.58139534883721,
+        "f1": 0.9136181985859206
+      },
+      "performance": {
+        "preprocess": {
+          "mean": 2.8210328511514215,
+          "median": 2.540866999879654,
+          "p95": 4.121659899965378
+        },
+        "inference": {
+          "mean": 10.140855004651394,
+          "median": 10.181792999901518,
+          "p95": 10.482466699977522
+        },
+        "postprocess": {
+          "mean": 1.8175588279137989,
+          "median": 1.6565539999646717,
+          "p95": 2.908165199869471
+        },
+        "end_to_end": {
+          "mean": 16.452795893017242,
+          "median": 15.941942000154086,
+          "p95": 19.26458829989315
+        },
+        "model_fps": 98.61101450926192,
+        "end_to_end_fps": 60.77994320858327,
+        "gpu_used_mb": 1609.0,
+        "timed_predictions": 215,
+        "warmup": 20,
+        "gpu": "Tesla T4"
+      },
+      "size_mb": 280.54
+    },
+    "trt_int8": {
+      "label": "TensorRT INT8",
+      "file": "/content/drive/MyDrive/EdgeAI/artifacts/tensorrt/best_int8.engine",
+      "accuracy": {
+        "precision": 0.9538163304278581,
+        "recall": 0.8838698553888428,
+        "mAP50": 0.9522664468455342,
+        "mAP50_95": 0.6624390019084176,
+        "images": 43,
+        "conf": 0.001,
+        "iou": 0.5,
+        "eval_seconds": 2.5
+      },
+      "deploy_pr": {
+        "conf": 0.25,
+        "precision": 0.9258801729462631,
+        "recall": 0.9035563592525618,
+        "detections_per_image": 37.651162790697676,
+        "gt_per_image": 38.58139534883721,
+        "f1": 0.914582062233069
+      },
+      "performance": {
+        "preprocess": {
+          "mean": 2.776612111629643,
+          "median": 2.6087720002578862,
+          "p95": 3.5325950999322213
+        },
+        "inference": {
+          "mean": 5.627426055804769,
+          "median": 5.618974999833881,
+          "p95": 5.767455600107496
+        },
+        "postprocess": {
+          "mean": 1.5373378372270625,
+          "median": 1.4535820000673993,
+          "p95": 2.120640500106674
+        },
+        "end_to_end": {
+          "mean": 11.299608106980676,
+          "median": 11.108682000212866,
+          "p95": 12.933231800207068
+        },
+        "model_fps": 177.70113548955229,
+        "end_to_end_fps": 88.49864442486458,
+        "gpu_used_mb": 1413.0,
+        "timed_predictions": 215,
+        "warmup": 20,
+        "gpu": "Tesla T4"
+      },
+      "size_mb": 109.06
+    }
+  },
+  "builds": {
+    "trt_int8": {
+      "engine": "best_int8.engine",
+      "size_mb": 109.06,
+      "build_seconds": 132.2,
+      "strongly_typed": true,
+      "workspace_gib": 4,
+      "tensorrt": "11.5.0.63",
+      "gpu": "Tesla T4",
+      "source_onnx": "best_int8.onnx"
+    }
+  },
+  "verdict_fastest_within_tolerance": "TensorRT INT8"
+}

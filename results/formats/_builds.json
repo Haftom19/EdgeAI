@@ -1,0 +1,12 @@
+{
+  "trt_int8": {
+    "engine": "best_int8.engine",
+    "size_mb": 109.06,
+    "build_seconds": 132.2,
+    "strongly_typed": true,
+    "workspace_gib": 4,
+    "tensorrt": "11.5.0.63",
+    "gpu": "Tesla T4",
+    "source_onnx": "best_int8.onnx"
+  }
+}

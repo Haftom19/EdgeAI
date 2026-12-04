@@ -1,0 +1,52 @@
+{
+  "benchmark_type": "controlled_full_validation_image_set",
+  "settings": {
+    "image_count": 43,
+    "image_size": 1280,
+    "batch_size": 1,
+    "confidence_threshold": 0.25,
+    "iou_threshold": 0.5,
+    "max_detections": 300,
+    "warmup_iterations": 10,
+    "passes": 3,
+    "gpu": "Tesla T4",
+    "timing_scope": "In-memory image to prediction result; includes prediction pipeline overhead, excludes model loading and image disk reading."
+  },
+  "environment": {
+    "pytorch_version": "2.14.1+cu130",
+    "pytorch_cuda_version": "13.0",
+    "onnxruntime_version": "1.32.0",
+    "onnxruntime_available_providers": [
+      "TensorrtExecutionProvider",
+      "CUDAExecutionProvider",
+      "CPUExecutionProvider"
+    ],
+    "ultralytics_version": "8.4.218"
+  },
+  "pytorch": {
+    "model_path": "/content/drive/MyDrive/EdgeAI/models/best.pt",
+    "images_per_pass": 43,
+    "passes": 3,
+    "timed_predictions": 129,
+    "preprocess_mean_ms": 4.413880488355132,
+    "inference_mean_ms": 17.207243310079413,
+    "postprocess_mean_ms": 1.3004662015480635,
+    "prediction_call_mean_ms": 23.31970813178691,
+    "prediction_call_median_ms": 23.25489000008929,
+    "prediction_call_p95_ms": 24.650354799859997,
+    "approx_single_image_fps": 42.882183359615375
+  },
+  "onnx": {
+    "model_path": "/content/drive/MyDrive/EdgeAI/artifacts/onnx/best.onnx",
+    "images_per_pass": 43,
+    "passes": 3,
+    "timed_predictions": 129,
+    "preprocess_mean_ms": 6.650771038760136,
+    "inference_mean_ms": 31.89176782946159,
+    "postprocess_mean_ms": 1.801429488364721,
+    "prediction_call_mean_ms": 40.887775868215556,
+    "prediction_call_median_ms": 40.75749200001155,
+    "prediction_call_p95_ms": 42.580338800098616,
+    "approx_single_image_fps": 24.457187478797497
+  }
+}

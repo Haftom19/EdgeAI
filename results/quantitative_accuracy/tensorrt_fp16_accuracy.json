@@ -1,0 +1,13 @@
+{
+    "model": "TensorRT FP16",
+    "precision": 0.9496004612283682,
+    "recall": 0.8858549491460883,
+    "mAP50": 0.9450316380707697,
+    "mAP50_95": 0.6669716346620753,
+    "confidence_threshold": 0.001,
+    "iou_threshold": 0.5,
+    "image_size": 1280,
+    "batch_size": 1,
+    "max_det": 300,
+    "evaluation_time_seconds": 2.65
+}

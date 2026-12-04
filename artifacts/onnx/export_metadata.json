@@ -1,0 +1,36 @@
+{
+  "onnx_path": "/content/drive/MyDrive/EdgeAI/artifacts/onnx/best.onnx",
+  "size_mb": 36.87,
+  "ir_version": 8,
+  "opsets": [
+    {
+      "domain": "ai.onnx",
+      "version": 18
+    }
+  ],
+  "inputs": [
+    {
+      "name": "images",
+      "dims": [
+        1,
+        3,
+        1280,
+        1280
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "name": "output0",
+      "dims": [
+        1,
+        5,
+        33600
+      ]
+    }
+  ],
+  "imgsz": 1280,
+  "batch": 1,
+  "dynamic": false,
+  "simplify": true
+}

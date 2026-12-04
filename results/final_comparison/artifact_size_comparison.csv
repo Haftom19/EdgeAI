@@ -1,0 +1,6 @@
+Artifact,File Size (MB),File Path
+PyTorch FP32,19.428166389465332,/content/drive/MyDrive/EdgeAI/models/best.pt
+ONNX FP32,36.869361877441406,/content/drive/MyDrive/EdgeAI/artifacts/onnx/best.onnx
+ONNX FP16,18.636587142944336,/content/drive/MyDrive/EdgeAI/artifacts/onnx/best_fp16.onnx
+TensorRT FP32,378.69652938842773,/content/drive/MyDrive/EdgeAI/artifacts/tensorrt/best_fp32.engine
+TensorRT FP16,280.5448341369629,/content/drive/MyDrive/EdgeAI/artifacts/tensorrt/best_fp16.engine

@@ -1,0 +1,137 @@
+{
+    "accuracy": {
+        "PyTorch": {
+            "precision": 0.9587240872398408,
+            "recall": 0.8770343580470162,
+            "mAP50": 0.9399717932973672,
+            "mAP50_95": 0.6667283854228894,
+            "evaluation_time_seconds": 2.592
+        },
+        "ONNX": {
+            "precision": 0.9508554221448002,
+            "recall": 0.8842676311030742,
+            "mAP50": 0.9447584536677601,
+            "mAP50_95": 0.6676054681075813,
+            "evaluation_time_seconds": 3.626
+        },
+        "TensorRT FP32": {
+            "precision": 0.9508554556770261,
+            "recall": 0.8842676311030742,
+            "mAP50": 0.9447584536677601,
+            "mAP50_95": 0.6676054681075813,
+            "evaluation_time_seconds": 3.259
+        },
+        "TensorRT FP16": {
+            "precision": 0.9496004612283682,
+            "recall": 0.8858549491460883,
+            "mAP50": 0.9450316380707697,
+            "mAP50_95": 0.6669716346620753,
+            "evaluation_time_seconds": 2.65
+        }
+    },
+    "performance": {
+        "PyTorch": {
+            "preprocess": 4.413880488355132,
+            "inference": 17.207243310079413,
+            "postprocess": 1.3004662015480635,
+            "prediction_mean": 23.31970813178691,
+            "prediction_median": 23.25489000008929,
+            "prediction_p95": 24.650354799859997,
+            "inference_fps": 42.882183359615375,
+            "prediction_fps": 42.882183359615375
+        },
+        "ONNX": {
+            "preprocess": 6.650771038760136,
+            "inference": 31.89176782946159,
+            "postprocess": 1.801429488364721,
+            "prediction_mean": 40.887775868215556,
+            "prediction_median": 40.75749200001155,
+            "prediction_p95": 42.580338800098616,
+            "inference_fps": 24.457187478797497,
+            "prediction_fps": 24.457187478797497
+        },
+        "TensorRT FP32": {
+            "preprocess": 5.456679162807984,
+            "inference": 26.813166945730206,
+            "postprocess": 1.479127387592739,
+            "prediction_mean": 34.19261062788601,
+            "prediction_median": 34.184742999968876,
+            "prediction_p95": 35.77803419998418,
+            "inference_fps": 37.295109601338694,
+            "prediction_fps": 29.246085093732017
+        },
+        "TensorRT FP16": {
+            "preprocess": 4.969587728683039,
+            "inference": 9.750186387601536,
+            "postprocess": 1.3657180620136153,
+            "prediction_mean": 16.492137434115577,
+            "prediction_median": 16.365824999866163,
+            "prediction_p95": 17.343117000018538,
+            "inference_fps": 102.56214191675484,
+            "prediction_fps": 60.63495432262185
+        }
+    },
+    "tensorrt_fp16_vs_fp32": {
+        "performance": [
+            {
+                "Metric": "Inference latency",
+                "FP32": 26.813166945730206,
+                "FP16": 9.750186387601536,
+                "Improvement (%)": 63.636573004092014
+            },
+            {
+                "Metric": "Prediction-call latency",
+                "FP32": 34.19261062788601,
+                "FP16": 16.492137434115577,
+                "Improvement (%)": 51.76695452243326
+            },
+            {
+                "Metric": "Model inference FPS",
+                "FP32": 37.295109601338694,
+                "FP16": 102.56214191675484,
+                "Improvement (%)": 175.00158335256216
+            },
+            {
+                "Metric": "Prediction-call FPS",
+                "FP32": 29.246085093732017,
+                "FP16": 60.63495432262185,
+                "Improvement (%)": 107.32673835930629
+            }
+        ],
+        "accuracy_difference": [
+            {
+                "Metric": "precision",
+                "FP32": 0.9508554556770261,
+                "FP16": 0.9496004612283682,
+                "Absolute Difference": -0.0012549944486579534
+            },
+            {
+                "Metric": "recall",
+                "FP32": 0.8842676311030742,
+                "FP16": 0.8858549491460883,
+                "Absolute Difference": 0.001587318043014152
+            },
+            {
+                "Metric": "mAP50",
+                "FP32": 0.9447584536677601,
+                "FP16": 0.9450316380707697,
+                "Absolute Difference": 0.00027318440300960756
+            },
+            {
+                "Metric": "mAP50_95",
+                "FP32": 0.6676054681075813,
+                "FP16": 0.6669716346620753,
+                "Absolute Difference": -0.000633833445505938
+            }
+        ]
+    },
+    "configuration": {
+        "imgsz": 1280,
+        "batch": 1,
+        "conf": 0.001,
+        "iou": 0.5,
+        "max_det": 300,
+        "device": 0,
+        "validation_images": 43
+    }
+}
