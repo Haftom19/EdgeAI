@@ -6,6 +6,14 @@ A reproducible Edge AI inference optimization experiment for a fine-tuned **YOLO
 
 The objective is to measure the trade-off between detection accuracy, inference latency, throughput, GPU memory use, and artifact size, then identify the fastest format within the project's accuracy tolerance.
 
+## Run the pipeline
+
+The notebook is the executable entry point for this project: [Open `YOLO26_Edge_AI.ipynb`](NoteBooks/YOLO26_Edge_AI.ipynb).
+
+1. Open the notebook in Google Colab and select a GPU runtime.
+2. Make the MOT20 dataset and trained checkpoint available at the paths described below.
+3. Run the notebook sections in order. Results are written to `results/` and `artifacts/`.
+
 ---
 
 ## 1. Project highlights
